@@ -1,3 +1,5 @@
-A beautifully warm dual theme.  
+A beautifully warm dual theme.   
+   
 Originally by [Jonathan Olaleye](https://github.com/jolaleye), later archived by them and now continued by me.  
-[horizontheme.netlify.app](horizontheme.netlify.app)   
+
+[Index of all Horizon themes.](https://github.com/FireInsight/horizon-theme/wiki/Index/)
