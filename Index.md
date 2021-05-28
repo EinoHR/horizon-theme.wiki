@@ -3,5 +3,8 @@
 ## Text editors
 * [VScode](https://github.com/FireInsight/horizon-theme/tree/master/vscode)
 
+## Other programs
+* [Firefox](https://addons.mozilla.org/en-US/firefox/addon/horizon-theme/)
+
 ## Websites
 * [Ecosia.org](https://github.com/FireInsight/horizon-theme/tree/master/userstyles/ecosia)
