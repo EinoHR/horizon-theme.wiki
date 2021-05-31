@@ -3,6 +3,7 @@
 ## Text editors
 * [VScode](https://github.com/FireInsight/horizon-theme/tree/master/vscode)
 * [Vim/Neovim](https://github.com/ntk148v/vim-horizon)
+* [IntelliJ](https://github.com/xShivan/horizon-theme-jetbrains)
 
 ## Terminals
 
